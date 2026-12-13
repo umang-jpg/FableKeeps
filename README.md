@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.png" alt="FableKeeps — a digital journal of kept memories" width="100%" />
+<img src="frontend/src/assets/banner.png" alt="FableKeeps — a digital journal of kept memories" width="100%" />
 
 <br />
 
